@@ -1,0 +1,6 @@
+# NLP Libraries
+nltk>=3.8
+textblob>=0.17.1
+
+# Web API (optional, for API mode)
+flask>=2.0
